@@ -1,4 +1,4 @@
-package com.joysistvi.s08;
+package com.joysistvi.s08.activity;
 
 import java.util.Scanner;
 
